@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/MrBanana2011/FS25_RheintalBoeoeoess/releases/latest"><img src="bilder/knopf_download.png" alt="Neueste Version herunterladen" height="74"></a>
+  <a href="https://mrbanana2011.github.io/busmod/download.html"><img src="bilder/knopf_download.png" alt="Neueste Version herunterladen" height="74"></a>
   &nbsp;
   <a href="https://mrbanana2011.github.io/busmod/trailer.html"><img src="bilder/knopf_trailer.png" alt="Trailer ansehen" height="74"></a>
   &nbsp;
@@ -82,8 +82,8 @@ Ausserdem: Türen zum Öffnen, Mitfahrerplätze im Multiplayer, Scheibenwischer 
 
 ## Installation
 
-1. Auf **[Neueste Version](https://github.com/MrBanana2011/FS25_RheintalBoeoeoess/releases/latest)** klicken.
-2. Unter «Assets» die Datei **FS25_RheintalBoeoeoess.zip** herunterladen. «Source code» ist nicht der Mod.
+1. Auf **[Mod herunterladen](https://mrbanana2011.github.io/busmod/download.html)** klicken.
+2. Auf der Seite den grünen Knopf drücken. Die Datei **FS25_RheintalBoeoeoess.zip** landet in deinem Download-Ordner.
 3. Die Zip-Datei **nicht entpacken** und in diesen Ordner legen:
 
    ```
