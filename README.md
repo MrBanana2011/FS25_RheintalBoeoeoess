@@ -5,12 +5,12 @@
 <p align="center">
   <a href="https://github.com/MrBanana2011/FS25_RheintalBoeoeoess/releases/latest"><img src="bilder/knopf_download.png" alt="Neueste Version herunterladen" height="74"></a>
   &nbsp;
-  <a href="#trailer"><img src="bilder/knopf_trailer.png" alt="Trailer ansehen" height="74"></a>
+  <a href="https://mrbanana2011.github.io/busmod/trailer.html"><img src="bilder/knopf_trailer.png" alt="Trailer ansehen" height="74"></a>
   &nbsp;
   <a href="https://github.com/MrBanana2011/FS25_RheintalBoeoeoess/issues"><img src="bilder/knopf_fehler.png" alt="Fehler melden" height="74"></a>
 </p>
 
-<h3 align="center">6 Busse · 22 Zielanzeigen · eigenes Busunternehmen  </h3>
+<h3 align="center">6 Busse · 22 Zielanzeigen · eigenes Busunternehmen · über 210 km/h</h3>
 
 <p align="center">
   Fahr Linienbus im Rheintal: Busdepot bauen, Haltestellen aufstellen, Fahrgäste mitnehmen und Fahrgeld verdienen.
@@ -20,7 +20,11 @@
 
 ## Trailer
 
-https://github.com/user-attachments/assets/a47e0815-aeeb-4420-ad5e-1fa630ff0f2a
+<p align="center">
+  <a href="https://mrbanana2011.github.io/busmod/trailer.html"><img src="https://mrbanana2011.github.io/busmod/bilder/trailer_bild.jpg" alt="Trailer in Full HD abspielen" width="100%"></a>
+</p>
+
+<p align="center"><sub>Klick auf das Bild, um den Trailer in Full HD zu sehen (65 Sekunden, mit Ton).</sub></p>
 
 ---
 
