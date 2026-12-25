@@ -10,7 +10,7 @@
   <a href="https://github.com/MrBanana2011/FS25_RheintalBoeoeoess/issues"><img src="bilder/knopf_fehler.png" alt="Fehler melden" height="74"></a>
 </p>
 
-<h3 align="center">6 Busse · 22 Zielanzeigen · eigenes Busunternehmen · </h3>
+<h3 align="center">6 Busse · 22 Zielanzeigen · eigenes Busunternehmen  </h3>
 
 <p align="center">
   Fahr Linienbus im Rheintal: Busdepot bauen, Haltestellen aufstellen, Fahrgäste mitnehmen und Fahrgeld verdienen.
